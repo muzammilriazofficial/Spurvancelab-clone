@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Kubernetes & Cloud Native Fundamentals",
+    "description": "Master containers, orchestration, and production-grade K8s patterns. Includes hands-on with EKS and GKE.",
+    "category": "cloud-native",
+    "duration": "6 weeks",
+    "level": "Intermediate",
+    "icon": "☸️"
+  },
+  {
+    "id": 2,
+    "title": "LLM Engineering & RAG Systems",
+    "description": "Build retrieval-augmented generation pipelines, fine-tune open-source LLMs, deploy with vLLM and LangChain.",
+    "category": "ai-ml",
+    "duration": "8 weeks",
+    "level": "Advanced",
+    "icon": "🧠"
+  },
+  {
+    "id": 3,
+    "title": "Open Source Contribution Mastery",
+    "description": "Learn Git workflows, maintainer best practices, and how to contribute to CNCF, Apache, and real-world projects.",
+    "category": "opensource",
+    "duration": "5 weeks",
+    "level": "Intermediate",
+    "icon": "🔓"
+  },
+  {
+    "id": 4,
+    "title": "DevSecOps Pipeline & Zero Trust",
+    "description": "GitHub Actions, Tekton, security scanning, policy-as-code, and zero-trust architecture with SPIFFE/SPIRE.",
+    "category": "devsecops",
+    "duration": "7 weeks",
+    "level": "Advanced",
+    "icon": "🛡️"
+  },
+  {
+    "id": 5,
+    "title": "Production AI/ML with MLOps",
+    "description": "Feature stores, model monitoring, Kubeflow, and MLflow. Deploy scalable inference endpoints.",
+    "category": "ai-ml",
+    "duration": "9 weeks",
+    "level": "Advanced",
+    "icon": "🤖"
+  },
+  {
+    "id": 6,
+    "title": "Cloud Migration Strategies",
+    "description": "Lift & shift, re-platforming, and hybrid cloud architectures. Real case studies from enterprise migrations.",
+    "category": "cloud-native",
+    "duration": "5 weeks",
+    "level": "Intermediate",
+    "icon": "☁️"
+  },
+  {
+    "id": 7,
+    "title": "Cybersecurity for Engineers",
+    "description": "Zero-trust, threat modeling, secure SDLC, and hands-on with SIEM and SAST tools.",
+    "category": "devsecops",
+    "duration": "6 weeks",
+    "level": "Intermediate",
+    "icon": "🔐"
+  },
+  {
+    "id": 8,
+    "title": "Open Source Observability",
+    "description": "Build dashboards and alerts with Prometheus, Grafana, OpenTelemetry, and Loki — 100% open source stack.",
+    "category": "opensource",
+    "duration": "4 weeks",
+    "level": "Beginner",
+    "icon": "📊"
+  }
+]
